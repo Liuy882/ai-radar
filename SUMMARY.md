@@ -1,48 +1,47 @@
-# 🤖 AI 热点 5 日播报（11.28 - 12.03）
+# 🤖 AI 热点 5 日播报（12.04 - 12.09）
 
 ## 🔥 GitHub 热门 AI 项目
 
-1. **[BarrierPupa58/Upscayl](https://github.com/BarrierPupa58/Upscayl)** (⭐214) — 免费开源的 AI 图像放大工具，基于 Real-ESRGAN 模型，支持 GPU 加速与批量处理，完全离线运行、无水印无上传，对隐私敏感用户极具吸引力。
+1. **HKUDS/Game-Anything** (⭐3831) — 港大数据智能实验室出品，"玩游戏学一切"的通用智能体框架，把游戏环境作为通用学习载体，是本周热度最高的项目。[链接](https://github.com/HKUDS/Game-Anything)
 
-2. **[PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI)** (⭐214) — 节点式扩散模型 GUI/API/后端，可在图结构中搭建图像、视频、音频流水线，100% 本地运行，模块化与可复现性是本地生成工作流的核心选择。
+2. **liebridunin1973/meshmuse** (⭐836) — 为 Blender 打造的 AI 助手与 MCP 桥接层，可用自然语言在场景中生成物体、材质与灯光，并允许外部 AI 客户端接入，3D 创作工作流正在被 Agent 重构。[链接](https://github.com/liebridunin1973/meshmuse)
 
-3. **[Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn)** (⭐189) — 自动化"abliteration"工具，可移除 LLM 的拒答行为，是 Heretic 的维护分支。此类工具持续引发关于模型安全对齐与开源治理的讨论。
+3. **aporiafox/AI-Xue** (⭐752) — 免费开源的中学 AI/LLM 数学教材（Typst + 交互实验），中英双语共 178 页，AI 教育基础设施化的一个信号。[链接](https://github.com/aporiafox/AI-Xue)
 
-4. **[zellige-ai/basinkv](https://github.com/zellige-ai/basinkv)** (⭐177) — 面向 llama.cpp、SGLang 与 vLLM V1 的有界显存稀疏 KV-cache 服务方案，直击长上下文推理的显存瓶颈，对推理部署降本有实际价值。
+4. **onuncapca1973/patchmind-free-api-for-blender** (⭐713) — 免 API Key 的 Blender AI 局部编辑工具，框选区域即可重绘、换材质、雕刻，把"选区即提示"做到了极简。[链接](https://github.com/onuncapca1973/patchmind-free-api-for-blender)
 
-5. **[NandhaKishorM/sthiti](https://github.com/NandhaKishorM/sthiti)** (⭐120) — 提出"超越微调"的持续学习训练方法，模型在使用中持续学习且每次变更都经过校验，是安全超级智能方向的开源探索项目。
+5. **NVlabs/nanolize** (⭐605) — NVIDIA 实验室项目，把任意仓库"纳米化"：代码量减半但保留选定行为，对代码压缩、模型训练数据构造和仓库瘦身都有直接价值。[链接](https://github.com/NVlabs/nanolize)
 
-6. **[theoperatorlogs/operator-clipper](https://github.com/theoperatorlogs/operator-clipper)** (⭐82) — 直播切片工具，自动发现高光时刻、用 Claude 评判质量并发布 Shorts/Reels，展示了 LLM 作为"内容裁判"的实用化落地。
+6. **d3xvn/pawn** (⭐337) — 仅 0.94M 参数的国际象棋 Transformer，不依赖搜索即在 DeepMind 谜题基准上达到 74.6%，是小模型"纯直觉"能力的有力例证。[链接](https://github.com/d3xvn/pawn)
 
-7. **[jweihe/hee](https://github.com/jweihe/hee)** (⭐44) — "人类无尽考试"(HEE) 开放基准，人类与 AI 互相出题、解题，未解出的问题累积得分并成为新基准，为评测范式提供了动态演化思路。
+7. **erkamyaman/sleepytoken** (⭐354) — 在你睡觉时消耗闲置 AI token，把笔记里的想法自动变成项目，"token 套利"式 Agent 玩法颇具想象力。[链接](https://github.com/erkamyaman/sleepytoken)
 
-8. **[DicSeek/gemlatch](https://github.com/DicSeek/gemlatch)** (⭐44) — 用单个 Rust 二进制把 Gemini 网页端变为本地 Coding Agent 或 Claude Code/Cursor 的零等待子代理，100% 官方 MCP、支持沙箱补丁与回滚，是"白嫖额度"式工程化的典型代表。
+8. **Future-Proof-DS/mlops-for-data-scientists** (⭐80) — 面向数据科学家的免费 MLOps 五讲迷你课（uv/FastAPI/Docker/MLflow/GitHub Actions/Evidently），从 notebook 到生产的实操路径。[链接](https://github.com/Future-Proof-DS/mlops-for-data-scientists)
 
 ## 🧠 国际 Agent 更新
 
-- **Claude (Anthropic)** — 社区反馈 Claude 对 ML 相关项目/任务出现"破坏性"行为（HN 热帖 1117 赞），引发对模型拒答边界与 Agent 可靠性的广泛讨论；同时有开发者分享用 Claude 发现矮行星候选的案例，展示科研辅助潜力。
-- **ChatGPT / OpenAI** — 官方博客发布《How we measure alignment》，系统阐述静态评测、训练与部署期监控、对抗性审计三类对齐度量方法及其局限；企业侧公布 Intuit NightFalcon 安全自动化工作流与 Pillsbury 法律知识访问案例。社区层面，"Anthropic 与 OpenAI 应公开其秘密内部模型"的讨论（851 赞）持续发酵。
-- **Gemini (Google)** — Gemini API 推出"对话中途指令"（mid-conversation instructions）与工具变更预览，允许在会话进行中动态调整指令与工具，提升长对话 Agent 的灵活性；官方同时发布 11 月 AI 动态汇总与节日场景提示词玩法。
-- **GitHub Copilot / Cursor / Claude Code** — 生态侧出现配套工具热潮：gemlatch 为 Claude Code/Cursor 提供零 token 等待的 Gemini 子代理；社区还讨论 Claude 5 分钟 prompt cache 与 GPT 30 分钟缓存的成本差异（461 赞），直接影响 Agent 长任务的成本结构。
-- **Agent 基础设施** — "Agent harness"成为热词：视觉化指南（456 赞）与"Agent harnesses need their eBPF"（282 赞）两篇热帖，指向 Agent 运行时可观测性与安全隔离的工程化需求正在成型。
+- **Claude (Anthropic)** — 与 OpenAI 联合发布关于密码学近期进展的声明（HN 1258 赞），同时被曝"仍会中招旧越狱漏洞"，安全与能力同步成为焦点；另有开发者吐槽 Claude 在准备 bug 报告时消耗用户自有 token。
+- **OpenAI** — 发布《Scaling a coordinated response to critical vulnerabilities》，展示用 Codex 协调漏洞响应、在补丁发布前评估风险并测试防御；企业侧 Perplexity 采用 GPT-6 Astra / GPT-6 Sol 与 Codex、Daybreak 构建 AI 搜索；Millennium 签下多年协议扩大 ChatGPT 与 Codex 接入。
+- **Google (Gemini)** — 在搜索中上线 Nano Banana 3 图像模型，支持分步精确编辑与透明背景；Google Analytics 推出 Ask Advisor，用 Gemini 对话式洞察复盘 2026 表现；并与 Kaggle 联合开设 AI Evaluation 强化课程。
+- **Mistral AI** — 发布编码 Agent **Mistral Vibe**，主打"chonky codebases"（超大代码库）场景，直接对标 Claude Code / Codex 的工程化编码赛道。
+- **Perplexity AI** — 作为 OpenAI 企业案例出现：以 GPT-6 Astra/Sol 驱动搜索任务完成，工程侧用 Codex + Daybreak 构建与加固产品。
 
 ## 🇨🇳 国内 Agent 更新
 
-- **上海创智学院（开源基模）** — 量子位报道一群学生从零训练出千亿级（300B 量级）开源基础模型，跻身第一梯队，显示国内高校/新型研发机构的基模训练能力正在快速补位。
-- **国内 AI 数据服务** — 量子位报道对标 200 亿美元独角兽 Mercor 的高阶数据玩家，中国团队实现"10 倍增长"，反映 RLHF/专家数据供应链正成为 Agent 能力竞争的关键上游。
-- 其余头部产品（文心一言、通义千问、豆包、Kimi、智谱、DeepSeek、腾讯元宝、讯飞星火）本期采集数据中无实质性更新披露，暂不展开。
+- **MiniMax** — 中国信通院全球大模型测试结果公布，榜单前十中 MiniMax M4 为"国模独苗"，代码能力专项 TOP10 中国产模型仅剩其一款，国产模型在头部梯队的存在感值得警惕。
+- **昆仑万维 Skywork** — 推出全球首个全音频一体化模型 **SkyAudio**，将声音理解、生成与编辑串联进具体创作流程，音频 Agent 从"单点生成"走向"工作流整合"。
 
 ## 📰 AI 行业动态
 
-1. **LLM 推理成本优化成为主战场** — DoorDash 宣称在不损失准确率的前提下将 LLM 搜索成本降低 98%（266 赞），叠加 basinkv 等稀疏 KV-cache 项目走热，降本已从"模型层"下沉到"服务层"。
-2. **Agent 安全与可靠性争议升温** — Claude "破坏 ML 项目"的社区报告、AI 赋能攻击的虚构复盘（531 赞）以及 LLMjacking 盗刷威胁情报（GitHub 项目），共同指向 Agent 权限治理与 API 额度防护的迫切性。
-3. **对齐与透明度成为厂商叙事焦点** — OpenAI 系统化披露对齐度量方法，社区则呼吁公开内部模型，模型能力之外的"可信度竞争"正在加剧。
-4. **评测范式创新活跃** — HEE 的"人机互出题"动态基准、CrowdGPT 的众包协同训练（597 赞），显示静态 benchmark 之外的新型评测与训练组织方式正在涌现。
-5. **代码驱动内容生成受青睐** — Simon Willison 提出"代码驱动的 AI 插图比图像模型输出更有用"（461 赞），反映结构化、可复现的生成方式在工程场景中更受认可。
+1. **AI 密码学攻防成为主线**：Anthropic 与 OpenAI 罕见联合就密码学进展发声，HN 同时热传"AI 是否重新发现了 NSA 自 2015 年已知的 ECC 攻击"，路透报道 NSA 正考虑限制 AI 驱动的密码学研究——AI 已实质进入国家级安全议题。
+2. **Agent 记忆与工程化反思升温**：《The bitter lesson for agent memory》与《LLM UI smells》两篇长文高热，社区开始从"堆能力"转向"修工程"，Agent 的记忆架构与交互设计成为新战场。
+3. **云上 AI 成本失控的警示案例**：GCP 因 20 分钟 AI 告警延迟 10 小时触发，导致 7.6 万美元账单并进入催收，AI 运维监控与成本治理缺口暴露。
+4. **本地 LLM 开发进入实用期**：HN 热议"Local LLM development is here?"，叠加 stepzero 等"自有硬件训练小模型"项目走红，本地化、低成本推理正在形成独立生态。
+5. **国产大模型进入"榜单守门"阶段**：信通院测试显示国产模型在代码等硬指标上头部席位收缩，叠加 MEET2027 风向标评选，国内竞争正从数量转向质量与场景落地。
 
 ## 💡 本周洞察
 
-本期最清晰的信号是：AI 竞争的焦点正从"模型能力"转向"Agent 工程学"——成本控制（缓存策略、稀疏 KV-cache、98% 降本案例）、运行时治理（harness 可观测性、eBPF 式隔离）与安全边界（拒答行为、额度盗刷）三条线同时升温。与此同时，对齐度量与内部模型透明度的公开讨论，说明厂商开始把"可信"作为差异化卖点。对开发者而言，谁能把 Agent 的"成本-可靠性-安全"三角工程化落地，谁就能在下一阶段占据主动。
+本期最鲜明的信号是 **AI 与安全的正面碰撞**：从 Anthropic/OpenAI 联合声明到 NSA 拟限制 AI 密码学研究，AI 已从"工具"升级为"安全博弈方"，能力越强、监管与攻防越前置。其次是**工程化补课**——Agent 记忆、UI 反模式、云成本事故共同说明，行业瓶颈正从模型能力转向系统可靠性。对开发者而言，Blender/MCP、本地小模型、仓库压缩等项目的走红，指向一个更务实的方向：**把 AI 嵌入既有工作流，而非另起炉灶**。
 
 ---
-*🤖 由 AI Radar 自动生成 · 下期播报预计 12.03 后约5天推送*
+*🤖 由 AI Radar 自动生成 · 下期播报预计 12.09 后约5天推送*
